@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Harsh Dixit | Portfolio</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <style>
+    /* --- CSS STYLES --- */
+    :root {
+      --primary: #8a2be2; /* BlueViolet */
+      --secondary: #00d4ff; /* SkyBlue */
+      --dark-bg: #121212;
+      --card-bg: #1e1e1e;
+      --text-main: #f0f0f0;
+      --text-muted: #b0b0b0;
+    }
+
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-color: var(--dark-bg);
+      color: var(--text-main);
+      line-height: 1.6;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    /* Navigation */
+    nav {
+      background: rgba(30, 30, 30, 0.95);
+      padding: 1rem;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      display: flex;
+      justify-content: center;
+      gap: 1.5rem;
+      border-bottom: 2px solid var(--primary);
+      flex-wrap: wrap;
+    }
+
+    nav a {
+      color: var(--text-main);
+      text-decoration: none;
+      font-weight: 500;
+      transition: color 0.3s;
+      text-transform: uppercase;
+      font-size: 0.9rem;
+    }
+
+    nav a:hover {
+      color: var(--secondary);
+    }
+
+    /* Layout */
+    section {
+      padding: 4rem 2rem;
+      max-width: 900px;
+      margin: auto;
+    }
+
+    h2 {
+      color: var(--secondary);
+      border-bottom: 2px solid var(--primary);
+      padding-bottom: 0.5rem;
+      display: inline-block;
+      margin-bottom: 2rem;
+    }
+
+    h3 {
+      color: var(--text-main);
+      margin-top: 0;
+      font-size: 1.4rem;
+    }
+
+    /* Hero Section */
+    .hero {
+      text-align: center;
+      padding-top: 6rem;
+      padding-bottom: 4rem;
+      background: radial-gradient(circle at center, #2a1b3d 0%, #121212 70%);
+    }
+
+    .profile-img {
+      width: 180px;
+      height: 180px;
+      object-fit: cover;
+      border-radius: 50%;
+      border: 4px solid var(--primary);
+      box-shadow: 0 0 20px rgba(138, 43, 226, 0.5);
+      margin-bottom: 1.5rem;
+    }
+
+    .social-links {
+      margin-top: 1.5rem;
+    }
+
+    .social-btn {
+      display: inline-block;
+      margin: 5px 10px;
+      padding: 10px 20px;
+      background: var(--card-bg);
+      color: white;
+      text-decoration: none;
+      border-radius: 30px;
+      border: 1px solid var(--primary);
+      transition: all 0.3s ease;
+    }
+
+    .social-btn:hover {
+      background: var(--primary);
+      transform: translateY(-3px);
+    }
+
+    /* Cards (Used for Projects, Skills, Experience) */
+    .card-container {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 1.5rem;
+    }
+
+    /* Using 'card' class to style your 'project' and 'skill' content nicely */
+    .card, .project, .skill {
+      background: var(--card-bg);
+      padding: 1.5rem;
+      border-radius: 12px;
+      border-left: 5px solid var(--primary);
+      box-shadow: 0 4px 6px rgba(0,0,0,0.3);
+      transition: transform 0.3s;
+      margin-bottom: 1rem; /* Added based on your original code */
+    }
+
+    .card:hover, .project:hover, .skill:hover {
+      transform: translateY(-5px);
+    }
+
+    .sub-info {
+      color: var(--text-muted);
+      font-size: 0.9rem;
+      margin-bottom: 0.5rem;
+      font-style: italic;
+    }
+
+    /* Contact Form */
+    form {
+      background: var(--card-bg);
+      padding: 2rem;
+      border-radius: 12px;
+      max-width: 600px;
+      margin: auto;
+    }
+
+    label {
+      display: block;
+      margin-bottom: 0.5rem;
+      color: var(--secondary);
+    }
+
+    input, textarea {
+      width: 100%;
+      padding: 12px;
+      margin-bottom: 1.5rem;
+      border: 1px solid #444;
+      border-radius: 5px;
+      background: #2a2a2a;
+      color: white;
+      font-family: inherit;
+      box-sizing: border-box;
+    }
+
+    button {
+      background: var(--primary);
+      color: white;
+      border: none;
+      padding: 12px 30px;
+      border-radius: 5px;
+      cursor: pointer;
+      font-size: 1rem;
+      transition: background 0.3s;
+      width: 100%;
+    }
+
+    button:hover {
+      background: #7a26c9;
+    }
+
+    footer {
+      text-align: center;
+      padding: 2rem;
+      background-color: #000;
+      color: var(--text-muted);
+      margin-top: 3rem;
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+
+  <nav>
+    <a href="#about">About</a>
+    <a href="#experience">Experience</a>
+    <a href="#projects">Projects</a>
+    <a href="#skills">Skills</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <header class="hero" id="about">
+    <img src="profile.jpg" alt="Harsh Dixit" class="profile-img" onerror="this.src='https://via.placeholder.com/150'">
+    
+    <h1>Hi, I'm Harsh Dixit</h1> 
+    <p>Web Developer (MERN) | B.Tech Student at KIIT</p>
+    
+    <div class="social-links">
+      <a href="https://www.linkedin.com/in/harsh-dixit-b7234627b/" target="_blank" class="social-btn">
+        <i class="fab fa-linkedin"></i> LinkedIn
+      </a>
+      <a href="https://github.com/harshdixit1223/harshdixit1223" target="_blank" class="social-btn">
+        <i class="fab fa-github"></i> GitHub
+      </a>
+    </div>
+  </header>
+
+  <section id="intro">
+    <h2>About Me</h2>
+    <p>I am a passionate developer with experience in HTML, CSS, and JavaScript. I love creating responsive, user-friendly websites and web applications. I am also equipped with experience using Python, Data Structures and DBMS as well. Currently I am pursuing my bachelor in Electronics & Computer science from Kalinga institute of industrial technology.</p>
+  </section>
+
+  <section id="experience">
+    <h2>Experience</h2>
+    <div class="card">
+      <h3>Product Manager</h3>
+      <p class="sub-info">Smart India Hackathon (SIH) | Web & App Development Project</p>
+      <p>Led the team in developing a comprehensive solution. Managed the product lifecycle from ideation to prototype and coordinated between backend and frontend developers.</p>
+    </div>
+  </section>
+
+  <section id="education">
+    <h2>Education</h2>
+    <div class="card-container">
+      <div class="card">
+        <h3>B.Tech in Electronics & Computer Science</h3>
+        <p class="sub-info">Kalinga Institute of Industrial Technology (2023-2027)</p>
+        <p><strong>CGPA:</strong> 7.89</p>
+      </div>
+      <div class="card">
+        <h3>Senior Secondary</h3>
+        <p class="sub-info">Singhania Educational Institute (2021-2022)</p>
+        <p>83.6%</p>
+      </div>
+      <div class="card">
+        <h3>High School</h3>
+        <p class="sub-info">Singhania Educational Institute (2019-2020)</p>
+        <p>88.6%</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects">
+    <h2>My Projects</h2>
+    <div class="card-container">
+      <div class="project">
+        <h3>2048 Game</h3>
+        <p>Developed a basic 2048 game using python. It is a strategic game puzzle that challenges players to merge tiles by managing space and planning moves efficiently. I used several libraries like turtle for graphics.</p>
+      </div>
+      <div class="project">
+        <h3>Library Management System</h3>
+        <p>The project was about how a library management system works using Java. Using Data structures we made library management easy and organized.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="skills">
+    <h2>Skills</h2>
+    <div class="card-container">
+      <div class="skill">
+        <h3>HTML/CSS</h3>
+        <p>Familiar with HTML and CSS for designing simple and basic web pages which contain images, text and videos.</p>
+      </div>
+      <div class="skill">
+        <h3>Languages: C/C++/Python</h3>
+        <p>Flexible with programming languages like python for developing platforms related to Artificial Intelligence and Machine Learning, C and C++ to deal with DSA and also handling the programmable work in electronics core.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Contact Me</h2>
+    <form onsubmit="sendMessage(event)">
+      <label>Name:</label>
+      <input type="text" id="name" required />
+      
+      <label>Email:</label>
+      <input type="email" id="email" required />
+      
+      <label>Message:</label>
+      <textarea id="message" rows="5" required></textarea>
+      
+      <button type="submit">Send</button>
+    </form>
+  </section>
+
+  <footer>
+    &copy; 2025 [Harsh Dixit]. All Rights Reserved.
+  </footer>
+
+  <script>
+    function sendMessage(event) {
+      event.preventDefault();
+      const name = document.getElementById("name").value;
+      const email = document.getElementById("email").value;
+      const message = document.getElementById("message").value;
+
+      console.log("Message sent from:", name, email);
+      alert("Thanks for reaching out, " + name +
